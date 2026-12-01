@@ -1,0 +1,10 @@
+aiogram==3.34.0
+aiosqlite==0.22.1
+google-genai==1.75.0
+python-dotenv==1.2.4
+telethon==1.46.0
+aiogram==3.34.0
+aiosqlite==0.22.1
+google-genai==1.75.0
+python-dotenv==1.2.4
+telethon==1.46.0
